@@ -1,18 +1,16 @@
-### Hi 👋 WELCOME TO MY PROFILE
+# Mohamed Abdullahi Shaiye
 
-[![HitCount](http://hits.dwyl.com/Moshaiye/Moshaiye.svg)](http://hits.dwyl.com/Moshaiye/Moshaiye)
-<!--
-**moshaiye/moshaiye** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+MSc Economic and Financial Sciences (LM-56 R), University of Palermo.
+Economist and financial analyst working on econometrics, data analysis and finance.
 
-Here are some ideas to get you started:
-PLACES YOU CAN SEE ME👀
-Https://www.twitter.com/mohaaabdalle
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Tools:** Stata · Python · LaTeX/Overleaf · Excel
+
+## Featured project
+**[Econometrics Replication Lab](https://github.com/moshaiye/econometrics-replication-lab)**
+Econometrics methods from first principles in Python and Stata — formulas,
+worked examples, tests, and real-data replications (Card 1995; US macro series).
+
+## Interests
+Econometrics · causal inference · risk and markets · microeconomic theory · data analytics
+
+[LinkedIn](https://www.linkedin.com/in/shaiye)
